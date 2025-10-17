@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+background: #97a6f0;
+background: radial-gradient(circle, rgba(151, 166, 240, 1) 15%, rgba(171, 135, 178, 1) 50%, rgba(186, 112, 132, 1) 90%, rgba(252, 70, 107, 1) 100%);
+
+
+}
+.main{
+    width: 350px;
+    height: 450px;
+    background-color: rgb(237, 237, 237);
+    border-radius: 20px;
+    border: 3px solid rgb(226, 153, 240);
+    box-shadow: 0px 0px 2px 3px;
+}
+img{
+    border-radius: 50%;
+    padding: 5px 0px 5px 50px;
+    
+}
+h1{
+  display: flex;
+
+} 
+
+p{
+    display: flex;
+    align-items: center;
+     font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+    justify-content: center;
+}
+.ssylky{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.ssylky:hover{
+    cursor: pointer;
+
+
+}
